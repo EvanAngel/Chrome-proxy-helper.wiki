@@ -15,3 +15,5 @@ Use this chrome extension is very simple. First, input your proxy settings on op
 ## what is China list?
 
 China list is a set of website which can access directly in China mainland.
+
+## what is the difference between auto mode and manual mode ?
