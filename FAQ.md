@@ -8,6 +8,10 @@ A PAC file contains a JavaScript function “FindProxyForURL(url, host)”. This
 
 Multiple specifications provide a fall-back when a proxy fails to respond. The browser fetches this PAC file before requesting other URLs. The URL of the PAC file is either configured manually or determined automatically by the Web Proxy Autodiscovery Protocol.
 
-## how to use this extension
+## how to use this extension?
 
 Use this chrome extension is very simple. First, input your proxy settings on options page, second, select your proxy type on the popup page, that's all.
+
+## what is China list?
+
+China list is a set of website which can access directly in China mainland.
