@@ -10,6 +10,9 @@ Multiple specifications provide a fall-back when a proxy fails to respond. The b
 
 for more details, go [Proxy_auto-config](https://en.wikipedia.org/wiki/Proxy_auto-config)
 
+# How to install
+
+See Readme file Install section. [README](https://github.com/henices/Chrome-proxy-helper/blob/master/README.md)
 
 ## I use this extension but I can't access web site?
 
