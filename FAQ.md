@@ -21,3 +21,4 @@ China list is a set of website which can access directly in China mainland.
 ## what is the difference between auto mode and manual mode ?
 
 Any time, you can use only one of these two mode. PAC proxy use the auto mode and the others use the manual mode.
+Auto mode will ignore the bypass list, only manual mode will use the bypass list.
