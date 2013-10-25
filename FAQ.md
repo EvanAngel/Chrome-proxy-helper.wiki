@@ -14,13 +14,13 @@ for more details, go [Proxy_auto-config](https://en.wikipedia.org/wiki/Proxy_aut
 
 See Readme file Install section. [README](https://github.com/henices/Chrome-proxy-helper/blob/master/README.md)
 
-## I use this extension but I can't access web site?
-
-You must find proxies yourself. This extension only can help your set proxy for Google chrome browser.
-
 ## how to use this extension?
 
 Use this chrome extension is very simple. First, input your proxy settings on options page, second, select your proxy type on the popup page, that's all.
+
+## I use this extension but I can't access web site?
+
+You must find proxies yourself. This extension only can help your set proxy for Google chrome browser.
 
 ## what is China list?
 
