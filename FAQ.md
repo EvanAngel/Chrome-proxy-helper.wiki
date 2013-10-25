@@ -10,6 +10,11 @@ Multiple specifications provide a fall-back when a proxy fails to respond. The b
 
 for more details, go [Proxy_auto-config](https://en.wikipedia.org/wiki/Proxy_auto-config)
 
+
+## I use this extension but I can't access web site?
+
+You must find proxies yourself. This extension only can help your set proxy for Google chrome browser.
+
 ## how to use this extension?
 
 Use this chrome extension is very simple. First, input your proxy settings on options page, second, select your proxy type on the popup page, that's all.
