@@ -8,7 +8,7 @@ A PAC file contains a JavaScript function “FindProxyForURL(url, host)”. This
 
 Multiple specifications provide a fall-back when a proxy fails to respond. The browser fetches this PAC file before requesting other URLs. The URL of the PAC file is either configured manually or determined automatically by the Web Proxy Autodiscovery Protocol.
 
-for more details, go <https://en.wikipedia.org/wiki/Proxy_auto-config> (Proxy_auto-config)
+for more details, go [Proxy_auto-config](https://en.wikipedia.org/wiki/Proxy_auto-config)
 
 ## how to use this extension?
 
