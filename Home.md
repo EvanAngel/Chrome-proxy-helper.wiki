@@ -1,1 +1,1 @@
-Welcome to the Chrome-proxy-helper wiki!
+![setting](https://raw.github.com/henices/Chrome-proxy-helper/master/doc/options.png)
