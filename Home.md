@@ -1,1 +1,1 @@
-![setting](https://raw.github.com/henices/Chrome-proxy-helper/master/doc/options.png)
+Welcome to Websecuritas Proxy Helper wiki!
